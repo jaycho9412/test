@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>東立出版社 - 本月新書排行榜</title>
+    <meta name="description" content="東立出版社本月最暢銷的新書前三名，點擊查看詳細介紹。">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-effect"></div>
+    <header class="header">
+        <h1 class="glow-text">東立出版社</h1>
+        <p class="subtitle">本月新書銷售排行榜 TOP 3</p>
+    </header>
+
+    <main class="container">
+        <div id="ranking-list" class="ranking-grid">
+            <!-- Cards will be injected here by script.js -->
+        </div>
+    </main>
+
+    <!-- Modal for Book Details -->
+    <div id="book-modal" class="modal-backdrop hidden">
+        <div class="modal-content">
+            <button id="close-modal" class="close-btn" aria-label="關閉視窗">&times;</button>
+            <div class="modal-layout">
+                <div class="modal-image-container">
+                    <img id="modal-image" src="" alt="書籍封面" />
+                </div>
+                <div class="modal-info">
+                    <span id="modal-rank" class="rank-badge"></span>
+                    <h2 id="modal-title"></h2>
+                    <h3 id="modal-author"></h3>
+                    <div class="tags">
+                        <span class="tag">熱銷中</span>
+                        <span class="tag">漫畫</span>
+                    </div>
+                    <p id="modal-desc"></p>
+                    <button class="buy-btn">立即購買</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
